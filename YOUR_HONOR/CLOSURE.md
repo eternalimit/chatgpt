@@ -1,0 +1,29 @@
+# Final migration and closure — 2026-11-27
+Checkpoint 172. No new software version or production deployment.
+
+Fresh local verification: all 17 available standalone SHA-256 receipt files passed (16 checkpoint archives plus complete package). Complete package SHA-256: a52b9120204f708c79920e9b177265e62d30553460e0e3be9007c37d46dfe44c.
+
+Historical archive inventory (SHA-256):
+```
+checkpoint163 7db5e7ecb870fa762a50e3f3a82f87e9b72dd7879600f0b4915fb9e318b0e597
+checkpoint154 6865f47c12edb6f4c8852d329d22eeaac739135a3ad5ed84e7e0a67d4b9feb1c
+checkpoint145 cd5d08ef0b74c96fa10b1364d0ee9c4c3b66f213d0ad695e6c5db0b90e76c48e
+checkpoint136 bd9324f7fbc5987751740bdffb55ac6c6a2980a0b3b88e23e7e2c7753e91abbf
+checkpoint128 fdb93bf056b9ab3e9629d5cf3f7b084465d30c22c36e1b1dd7620016cdcaeb65
+checkpoint119 c3392b8c45c0a831844dc3f318d5cc76f2c687f1362ab5522a9562633986be11
+checkpoint109 dbc19177b0d27c968bd07a85ebe12d94a30f12e93f6b6a0c88ef96482d1af4e0
+checkpoint99 04ed5170fb3adda078845eb682b5f86f54dc3a68502469581e4246f29f65ca1d
+checkpoint91 11019c27e32a6dceed4bcc6c2dc9d461f4104ae604af1a897a11fa3f442581cb
+checkpoint82 38701278c854dbc8d6015d8a0c6cd2a4aa7051ca46a24f09dfad8f0913690420
+checkpoint74 07e6ca1e5b54a7bae588f456ececad458cd79f3e68b039839ea9fdc11be9b17a
+checkpoint66 5cdc3c4250c4f90ca1ad2dbbb075c0de76a478f4a712db98a84b8a6d757de10d
+checkpoint58 268bcf7139b98e13db6bd6d6cfad7022b535270473e5dda3a8cfdcf9f301895c
+checkpoint51 61ece838a670db1fda98721684c1082d46dc8b991fb9441c0d5e33dc3c217a9f
+checkpoint44 51da22dfff77e8826b79853a8a5659ed84562f8cb95d6718b3c3a9c105133c8d
+checkpoint37 5afe516f6c96cfbb997fade05096911fdbb3ba63d96cd22b87590239e800feac
+checkpoint16 9a1546ead6a2b0d53b8b40e1c1ad632c262c9b22f618aa65eefab1b8d76c1fe6
+checkpoint21 716d225942c4397ea1766ae46015606de49b0e0f26765e19a2e0248d649aa3d7
+```
+Historical final inspection reports 18 nested archives, 193 manifest entries and 114 successful historical test executions including repeats. These are not fresh tests or independent certification. The original investigation did not establish deliberate targeting or an internal provider root cause.
+
+Exclusions: private correspondence, account identifiers and raw historical archives. Historical source versions and full logs remain in the preserved downloadable complete archive, not fully migrated to this public repository. GitHub publication is a portable protocol and selected evidence, not a full archive mirror. No claim of complete public evidence migration. Production HOLD; independent third-party certification HOLD. Continuation test closed.
